@@ -1,0 +1,601 @@
+<!DOCTYPE html><html lang=en><head><title>Community Building Decentraland - current-situation</title><meta charset=utf-8><meta name=viewport content="width=device-width"><style>@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-400.woff2");font-family:gg sans;font-weight:400;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-500.woff2");font-family:gg sans;font-weight:500;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-600.woff2");font-family:gg sans;font-weight:600;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-700.woff2");font-family:gg sans;font-weight:700;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-normal-800.woff2");font-family:gg sans;font-weight:800;font-style:normal}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-400.woff2");font-family:gg sans;font-weight:400;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-500.woff2");font-family:gg sans;font-weight:500;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-600.woff2");font-family:gg sans;font-weight:600;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-700.woff2");font-family:gg sans;font-weight:700;font-style:italic}@font-face{src:url("https://cdn.jsdelivr.net/gh/Tyrrrz/DiscordFonts@master/ggsans-italic-800.woff2");font-family:gg sans;font-weight:800;font-style:italic}html,body{margin:0;padding:0;background-color:#36393e;color:#dcddde;font-family:"gg sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:17px;font-weight:400;scroll-behavior:smooth}a{color:#00aff4;text-decoration:none}a:hover{text-decoration:underline}img{object-fit:contain;image-rendering:high-quality;image-rendering:-webkit-optimize-contrast}.preamble{display:grid;grid-template-columns:auto 1fr;max-width:100%;padding:1rem}.preamble__guild-icon-container{grid-column:1}.preamble__guild-icon{max-width:88px;max-height:88px}.preamble__entries-container{grid-column:2;margin-left:1rem}.preamble__entry{margin-bottom:0.15rem;color:#ffffff;font-size:1.4rem}.preamble__entry--small{font-size:1rem}.chatlog{padding:1rem 0;width:100%;border-top:1px solid rgba(255,255,255,0.1);border-bottom:1px solid rgba(255,255,255,0.1)}.chatlog__message-group{margin-bottom:1rem}.chatlog__message-container{background-color:transparent;transition:background-color 1s ease}.chatlog__message-container--highlighted{background-color:rgba(114,137,218,0.2)}.chatlog__message-container--pinned{background-color:rgba(249,168,37,0.05)}.chatlog__message{display:grid;grid-template-columns:auto 1fr;padding:0.15rem 0;direction:ltr;unicode-bidi:bidi-override}.chatlog__message:hover{background-color:#32353b}.chatlog__message:hover .chatlog__short-timestamp{display:block}.chatlog__message-aside{grid-column:1;width:72px;padding:0.15rem 0.15rem 0 0.15rem;text-align:center}.chatlog__reply-symbol{height:10px;margin:6px 4px 4px 36px;border-left:2px solid #4f545c;border-top:2px solid #4f545c;border-radius:8px 0 0 0}.chatlog__avatar{width:40px;height:40px;border-radius:50%}.chatlog__short-timestamp{display:none;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__message-primary{grid-column:2;min-width:0}.chatlog__reply{display:flex;margin-bottom:0.15rem;align-items:center;color:#b5b6b8;font-size:0.875rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.chatlog__reply-avatar{width:16px;height:16px;margin-right:0.25rem;border-radius:50%}.chatlog__reply-author{margin-right:0.3rem;font-weight:600}.chatlog__reply-content{overflow:hidden;text-overflow:ellipsis}.chatlog__reply-link{cursor:pointer}.chatlog__reply-link *{display:inline;pointer-events:none}.chatlog__reply-link .chatlog__markdown-quote{display:inline}.chatlog__reply-link .chatlog__markdown-pre{display:inline}.chatlog__reply-link:hover{color:#ffffff}.chatlog__reply-link:hover *:not(.chatlog__markdown-spoiler){color:inherit}.chatlog__reply-edited-timestamp{margin-left:0.25rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__forwarded{display:flex;flex-direction:column;margin-bottom:0.15rem;padding:0.5rem;border-left:4px solid #4f545c;border-radius:4px;background-color:rgba(46,48,54,0.3)}.chatlog__forwarded-header{display:flex;align-items:center;margin-bottom:0.25rem;color:#b5b6b8;font-size:0.75rem;font-weight:600}.chatlog__forwarded-icon{width:16px;height:16px;margin-right:0.25rem}.chatlog__forwarded-content{color:#dcddde;font-size:0.95rem}.chatlog__forwarded-attachments{margin-top:0.3rem}.chatlog__forwarded-attachment{max-width:300px;max-height:200px;border-radius:3px}.chatlog__forwarded-timestamp{margin-top:0.25rem;color:#a3a6aa;font-size:0.75rem}.chatlog__system-notification-icon{width:18px;height:18px}.chatlog__system-notification-author{font-weight:500;color:#ffffff}.chatlog__system-notification-content{color:#96989d}.chatlog__system-notification-link{font-weight:500;color:#ffffff}.chatlog__system-notification-timestamp{margin-left:0.3rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__system-notification-timestamp a{color:inherit}.chatlog__header{margin-bottom:0.1rem}.chatlog__author{font-weight:500;color:#ffffff}.chatlog__author-tag{position:relative;top:-0.1rem;margin-left:0.3rem;padding:0.05rem 0.3rem;border-radius:3px;background-color:#5865F2;color:#ffffff;font-size:0.625rem;font-weight:500;line-height:1.3}.chatlog__timestamp{margin-left:0.3rem;color:#a3a6aa;font-size:0.75rem;font-weight:500;direction:ltr;unicode-bidi:bidi-override}.chatlog__timestamp a{color:inherit}.chatlog__content{padding-right:1rem;font-size:0.95rem;word-wrap:break-word}.chatlog__edited-timestamp{margin-left:0.15rem;color:#a3a6aa;font-size:0.75rem;font-weight:500}.chatlog__attachment{position:relative;width:fit-content;margin-top:0.3rem;border-radius:3px;overflow:hidden}.chatlog__attachment--hidden{cursor:pointer;box-shadow:0 0 1px 1px rgba(0,0,0,0.1)}.chatlog__attachment--hidden *{pointer-events:none}.chatlog__attachment-spoiler-caption{display:none;position:absolute;left:50%;top:50%;z-index:999;padding:0.4rem 0.8rem;border-radius:20px;transform:translate(-50%,-50%);background-color:rgba(0,0,0,0.9);color:#dcddde;font-size:0.9rem;font-weight:600;letter-spacing:0.05rem}.chatlog__attachment--hidden .chatlog__attachment-spoiler-caption{display:block}.chatlog__attachment--hidden:hover .chatlog__attachment-spoiler-caption{color:#fff}.chatlog__attachment-media{max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__attachment--hidden .chatlog__attachment-media{filter:blur(44px)}.chatlog__attachment-generic{max-width:520px;width:100%;height:40px;padding:10px;border:1px solid #292b2f;border-radius:3px;background-color:#2f3136;overflow:hidden}.chatlog__attachment--hidden .chatlog__attachment-generic{filter:blur(44px)}.chatlog__attachment-generic-icon{float:left;width:30px;height:100%;margin-right:10px}.chatlog__attachment-generic-size{color:#72767d;font-size:12px}.chatlog__attachment-generic-name{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.chatlog__embed{display:flex;margin-top:0.3rem;max-width:520px}.chatlog__embed-color-pill{flex-shrink:0;width:0.25rem;border-top-left-radius:3px;border-bottom-left-radius:3px}.chatlog__embed-color-pill--default{background-color:#202225}.chatlog__embed-content-container{display:flex;flex-direction:column;padding:0.5rem 0.6rem;border:1px solid rgba(46,48,54,0.6);border-top-right-radius:3px;border-bottom-right-radius:3px;background-color:rgba(46,48,54,0.3)}.chatlog__embed-content{display:flex;width:100%}.chatlog__embed-text{flex:1}.chatlog__embed-author-container{display:flex;margin-bottom:0.5rem;align-items:center}.chatlog__embed-author-icon{width:20px;height:20px;margin-right:0.5rem;border-radius:50%}.chatlog__embed-author{color:#ffffff;font-size:0.875rem;font-weight:600;direction:ltr;unicode-bidi:bidi-override}.chatlog__embed-author-link{color:#ffffff}.chatlog__embed-title{margin-bottom:0.5rem;color:#ffffff;font-size:0.875rem;font-weight:600}.chatlog__embed-description{color:#dcddde;font-weight:500;font-size:0.85rem}.chatlog__embed-fields{display:flex;flex-wrap:wrap;gap:0 0.5rem}.chatlog__embed-field{flex:0;min-width:100%;max-width:506px;padding-top:0.6rem;font-size:0.875rem}.chatlog__embed-field--inline{flex:1;flex-basis:auto;min-width:50px}.chatlog__embed-field-name{margin-bottom:0.2rem;color:#ffffff;font-weight:600}.chatlog__embed-field-value{color:#dcddde;font-weight:500}.chatlog__embed-thumbnail{flex:0;max-width:80px;max-height:80px;margin-left:1.2rem;border-radius:3px}.chatlog__embed-images{display:grid;margin-top:0.6rem;grid-template-columns:repeat(2,1fr);gap:0.25rem}.chatlog__embed-images--single{display:block}.chatlog__embed-image{object-fit:cover;object-position:center;max-width:500px;max-height:400px;width:100%;height:100%;border-radius:3px}.chatlog__embed-footer{margin-top:0.6rem;color:#dcddde}.chatlog__embed-footer-icon{width:20px;height:20px;margin-right:0.2rem;border-radius:50%;vertical-align:middle}.chatlog__embed-footer-text{vertical-align:middle;font-size:0.75rem;font-weight:500}.chatlog__embed-invite-container{min-width:320px;padding:0.6rem 0.7rem;border:1px solid rgba(46,48,54,0.6);border-radius:3px;background-color:rgba(46,48,54,0.3)}.chatlog__embed-invite-title{margin:0 0 0.8rem 0;color:#b9bbbe;font-size:0.75rem;font-weight:700;text-transform:uppercase}.chatlog__embed-invite{display:flex}.chatlog__embed-invite-guild-icon{width:50px;height:50px;border-radius:0.85rem}.chatlog__embed-invite-info{margin-left:1rem}.chatlog__embed-invite-guild-name{color:#ffffff;font-weight:600}.chatlog__embed-invite-guild-name a{color:inherit}.chatlog__embed-invite-channel-icon{width:18px;height:18px;vertical-align:bottom}.chatlog__embed-invite-channel-name{font-size:0.9rem;font-weight:600}.chatlog__embed-generic-image{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-generic-video{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-generic-gifv{object-fit:contain;object-position:left;max-width:45vw;max-height:500px;vertical-align:top;border-radius:3px}.chatlog__embed-spotify{border:0}.chatlog__embed-twitch{border:0}.chatlog__embed-youtube-container{margin-top:0.6rem}.chatlog__embed-youtube-thumbnail{max-width:400px;max-height:225px;border-radius:3px;cursor:pointer}.chatlog__sticker{width:180px;height:180px}.chatlog__sticker--media{max-width:100%;max-height:100%}.chatlog__reactions{display:flex}.chatlog__reaction{display:flex;margin:0.35rem 0.1rem 0.1rem 0;padding:0.125rem 0.375rem;border:1px solid transparent;border-radius:8px;background-color:#2f3136;align-items:center}.chatlog__reaction:hover{border:1px solid hsla(0,0%,100%,.2);background-color:transparent}.chatlog__reaction-count{min-width:9px;margin-left:0.35rem;color:#b9bbbe;font-size:0.875rem}.chatlog__reaction:hover .chatlog__reaction-count{color:#dcddde}.chatlog__markdown{max-width:100%;line-height:1.3;overflow-wrap:break-word}.chatlog__markdown h1{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1.5rem;line-height:1}.chatlog__markdown h2{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1.25rem;line-height:1}.chatlog__markdown h3{margin:1rem 0 0.5rem;color:#f2f3f5;font-size:1rem;line-height:1}.chatlog__markdown h1:first-child,h2:first-child,h3:first-child{margin-top:0.5rem}.chatlog__markdown ul,ol{margin:0 0 0 1rem;padding:0}.chatlog__markdown-preserve{white-space:pre-wrap}.chatlog__markdown-spoiler{background-color:rgba(255,255,255,0.1);padding:0 2px;border-radius:3px}.chatlog__markdown-spoiler--hidden{cursor:pointer;background-color:#202225;color:rgba(0,0,0,0)}.chatlog__markdown-spoiler--hidden:hover{background-color:rgba(32,34,37,0.8)}.chatlog__markdown-spoiler--hidden::selection{color:rgba(0,0,0,0)}.chatlog__markdown-quote{display:flex;margin:0.05rem 0}.chatlog__markdown-quote-border{margin-right:0.5rem;border:2px solid #4f545c;border-radius:3px}.chatlog__markdown-pre{background-color:#2f3136;font-family:"Consolas","Courier New",Courier,monospace;font-size:0.85rem;text-decoration:inherit}.chatlog__markdown-pre--multiline{display:block;margin-top:0.25rem;padding:0.5rem;border:2px solid #282b30;border-radius:5px;color:#b9bbbe}.chatlog__markdown-pre--multiline.hljs{background-color:#2f3136;color:#b9bbbe}.chatlog__markdown-pre--inline{display:inline-block;padding:2px;border-radius:3px}.chatlog__markdown-mention{border-radius:3px;padding:0 2px;background-color:rgba(88,101,242,.3);color:#dee0fc;font-weight:500}.chatlog__markdown-mention:hover{background-color:#5865f2;color:#ffffff}.chatlog__markdown-timestamp{background-color:rgba(255,255,255,0.1);padding:0 2px;border-radius:3px}.chatlog__emoji{width:1.325rem;height:1.325rem;margin:0 0.06rem;vertical-align:-0.4rem}.chatlog__emoji--small{width:1rem;height:1rem}.chatlog__emoji--large{width:2.8rem;height:2.8rem}.postamble{padding:1.25rem}.postamble__entry{color:#ffffff}</style><link rel=stylesheet href=https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/styles/solarized-dark.min.css><script src=https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.6/highlight.min.js></script><script>document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.chatlog__markdown-pre--multiline').forEach(e=>hljs.highlightBlock(e));});</script><script src=https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.8.1/lottie.min.js></script><script>document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.chatlog__sticker--media[data-source]').forEach(e=>{const anim=lottie.loadAnimation({container:e,renderer:'svg',loop:true,autoplay:true,path:e.getAttribute('data-source')});anim.addEventListener('data_failed',()=>e.innerHTML='<strong>[Sticker cannot be rendered]</strong>');});});</script><script>function scrollToMessage(event,id){const element=document.getElementById('chatlog__message-container-'+id);if(!element)
+return;event.preventDefault();element.classList.add('chatlog__message-container--highlighted');window.scrollTo({top:element.getBoundingClientRect().top-document.body.getBoundingClientRect().top-(window.innerHeight/2),behavior:'smooth'});window.setTimeout(()=>element.classList.remove('chatlog__message-container--highlighted'),2000);}
+function showSpoiler(event,element){if(!element)
+return;if(element.classList.contains('chatlog__attachment--hidden')){event.preventDefault();element.classList.remove('chatlog__attachment--hidden');}
+if(element.classList.contains('chatlog__markdown-spoiler--hidden')){event.preventDefault();element.classList.remove('chatlog__markdown-spoiler--hidden');}}</script><svg style=display:none xmlns=http://www.w3.org/2000/svg><defs><symbol id=attachment-icon viewBox="0 0 720 960"><path fill=#f4f5fb d=M50,935a25,25,0,0,1-25-25V50A25,25,0,0,1,50,25H519.6L695,201.32V910a25,25,0,0,1-25,25Z /><path fill=#7789c4 d=M509.21,50,670,211.63V910H50V50H509.21M530,0H50A50,50,0,0,0,0,50V910a50,50,0,0,0,50,50H670a50,50,0,0,0,50-50h0V191Z /><path fill=#f4f5fb d=M530,215a25,25,0,0,1-25-25V50a25,25,0,0,1,16.23-23.41L693.41,198.77A25,25,0,0,1,670,215Z /><path fill=#7789c4 d=M530,70.71,649.29,190H530V70.71M530,0a50,50,0,0,0-50,50V190a50,50,0,0,0,50,50H670a50,50,0,0,0,50-50Z /></symbol><symbol id=join-icon viewBox="0 0 18 18"><path fill=#3ba55c d="m0 8h14.2l-3.6-3.6 1.4-1.4 6 6-6 6-1.4-1.4 3.6-3.6h-14.2" /></symbol><symbol id=leave-icon viewBox="0 0 18 18"><path fill=#ed4245 d="m3.8 8 3.6-3.6-1.4-1.4-6 6 6 6 1.4-1.4-3.6-3.6h14.2v-2" /></symbol><symbol id=call-icon viewBox="0 0 18 18"><path fill=#3ba55c fill-rule=evenodd d="M17.7163041 15.36645368c-.0190957.02699568-1.9039523 2.6680735-2.9957762 2.63320406-3.0676659-.09785935-6.6733809-3.07188394-9.15694343-5.548738C3.08002193 9.9740657.09772497 6.3791404 0 3.3061316v-.024746C0 2.2060575 2.61386252.3152347 2.64082114.2972376c.7110335-.4971705 1.4917101-.3149497 1.80959713.1372281.19320342.2744561 2.19712724 3.2811005 2.42290565 3.6489167.09884826.1608492.14714912.3554431.14714912.5702838 0 .2744561-.07975258.5770327-.23701117.8751101-.1527655.2902036-.65262318 1.1664385-.89862055 1.594995.2673396.3768148.94804468 1.26429792 2.351016 2.66357424 1.39173858 1.39027775 2.28923588 2.07641807 2.67002628 2.34187563.4302146-.2452108 1.3086162-.74238132 1.5972981-.89423205.5447887-.28682915 1.0907006-.31944893 1.4568885-.08661115.3459689.2182151 3.3383754 2.21027167 3.6225641 2.41611376.2695862.19234426.4144887.5399137.4144887.91672846 0 .2969525-.089862.61190215-.2808189.88523346" /></symbol><symbol id=pencil-icon viewBox="0 0 18 18"><path fill=#99aab5 d="m0 14.25v3.75h3.75l11.06-11.06-3.75-3.75zm17.71-10.21c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75z" /></symbol><symbol id=pin-icon viewBox="0 0 18 18"><path fill=#b9bbbe d="m16.908 8.39684-8.29587-8.295827-1.18584 1.184157 1.18584 1.18584-4.14834 4.1475v.00167l-1.18583-1.18583-1.185 1.18583 3.55583 3.55502-4.740831 4.74 1.185001 1.185 4.74083-4.74 3.55581 3.555 1.185-1.185-1.185-1.185 4.1475-4.14836h.0009l1.185 1.185z" /></symbol><symbol id=channel-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M5.88657 21C5.57547 21 5.3399 20.7189 5.39427 20.4126L6.00001 17H2.59511C2.28449 17 2.04905 16.7198 2.10259 16.4138L2.27759 15.4138C2.31946 15.1746 2.52722 15 2.77011 15H6.35001L7.41001 9H4.00511C3.69449 9 3.45905 8.71977 3.51259 8.41381L3.68759 7.41381C3.72946 7.17456 3.93722 7 4.18011 7H7.76001L8.39677 3.41262C8.43914 3.17391 8.64664 3 8.88907 3H9.87344C10.1845 3 10.4201 3.28107 10.3657 3.58738L9.76001 7H15.76L16.3968 3.41262C16.4391 3.17391 16.6466 3 16.8891 3H17.8734C18.1845 3 18.4201 3.28107 18.3657 3.58738L17.76 7H21.1649C21.4755 7 21.711 7.28023 21.6574 7.58619L21.4824 8.58619C21.4406 8.82544 21.2328 9 20.9899 9H17.41L16.35 15H19.7549C20.0655 15 20.301 15.2802 20.2474 15.5862L20.0724 16.5862C20.0306 16.8254 19.8228 17 19.5799 17H16L15.3632 20.5874C15.3209 20.8261 15.1134 21 14.8709 21H13.8866C13.5755 21 13.3399 20.7189 13.3943 20.4126L14 17H8.00001L7.36325 20.5874C7.32088 20.8261 7.11337 21 6.87094 21H5.88657ZM9.41045 9L8.35045 15H14.3504L15.4104 9H9.41045Z" /></symbol><symbol id=thread-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M5.43309 21C5.35842 21 5.30189 20.9325 5.31494 20.859L5.99991 17H2.14274C2.06819 17 2.01168 16.9327 2.02453 16.8593L2.33253 15.0993C2.34258 15.0419 2.39244 15 2.45074 15H6.34991L7.40991 9H3.55274C3.47819 9 3.42168 8.93274 3.43453 8.85931L3.74253 7.09931C3.75258 7.04189 3.80244 7 3.86074 7H7.75991L8.45234 3.09903C8.46251 3.04174 8.51231 3 8.57049 3H10.3267C10.4014 3 10.4579 3.06746 10.4449 3.14097L9.75991 7H15.7599L16.4523 3.09903C16.4625 3.04174 16.5123 3 16.5705 3H18.3267C18.4014 3 18.4579 3.06746 18.4449 3.14097L17.7599 7H21.6171C21.6916 7 21.7481 7.06725 21.7353 7.14069L21.4273 8.90069C21.4172 8.95811 21.3674 9 21.3091 9H17.4099L17.0495 11.04H15.05L15.4104 9H9.41035L8.35035 15H10.5599V17H7.99991L7.30749 20.901C7.29732 20.9583 7.24752 21 7.18934 21H5.43309Z" /><path fill=#b9bbbe d="M13.4399 12.96C12.9097 12.96 12.4799 13.3898 12.4799 13.92V20.2213C12.4799 20.7515 12.9097 21.1813 13.4399 21.1813H14.3999C14.5325 21.1813 14.6399 21.2887 14.6399 21.4213V23.4597C14.6399 23.6677 14.8865 23.7773 15.0408 23.6378L17.4858 21.4289C17.6622 21.2695 17.8916 21.1813 18.1294 21.1813H22.5599C23.0901 21.1813 23.5199 20.7515 23.5199 20.2213V13.92C23.5199 13.3898 23.0901 12.96 22.5599 12.96H13.4399Z" /></symbol><symbol id=forward-icon viewBox="0 0 24 24"><path fill=#b9bbbe d="M13 4L21 12L13 20V15C8 15 4 17 1 22C2 16 6 10 13 9V4Z" /></symbol></defs></svg><body><div class=preamble><div class=preamble__guild-icon-container><img class=preamble__guild-icon src="https://cdn.discordapp.com/icons/995745388164305026/a_7b3fd9fa8cd836b2656deffcc28b54d9.gif?size=512" alt="Guild icon" loading=lazy></div><div class=preamble__entries-container><div class=preamble__entry>Community Building Decentraland</div><div class=preamble__entry>📁 Archive 📁 / current-situation</div></div></div>
+<div class="chatlog">
+
+<div class=chatlog__message-group><div id=chatlog__message-container-998977191738089555 class=chatlog__message-container data-message-id=998977191738089555><div class=chatlog__message><div class=chatlog__message-aside><img class=chatlog__avatar src="https://cdn.discordapp.com/avatars/300263609471336448/a_11422c2478d1e706dc23ef8cf67a31f5.gif?size=512" alt=Avatar loading=lazy></div><div class=chatlog__message-primary><div class=chatlog__header><span class=chatlog__author style=color:rgb(1,5,12) title=awedjob data-user-id=300263609471336448>AwedJob</span> <span class=chatlog__timestamp title="Tuesday, July 19, 2022 8:38 AM"><a href=#chatlog__message-container-998977191738089555>7/19/2022 8:38 AM</a></span></div><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>awedjob — 05/28/2022
+What are we dealing with here? Explain in as non-technical terms as you can what our current situation is. Who are the people and organizations involved? What products and vocabulary are new that others may not know or understand clearly? What is the timeframe of the situation? Is it a problem now or will it become one six months from now? What are the major issues? What is our call to action? What must change in order for things to improve?
+awedjob
+ pinned 
+a message
+ to this channel. See all 
+pinned messages
+.
+ — 05/28/2022
+awedjob — 05/28/2022
+Example::
+As of March 2022 there are 18,000 daily active users in Decentraland. Of those, xx,xxx are new arrivals and just xxx are returning users who have visited DCL two or more times over the previous month. Based on traffic reports, XX% of new arrivals visit Wondermine after entering the world via Genesis Plaza.
+awedjob — 05/28/2022
+Example::
+06 April 2022 CoinDesk article noting the decline in DAU (daily active users)
+
+<a href="https://www.coindesk.com/markets/2022/04/06/metaverse-majors-struggle-as-user-base-falls-short-of-market-expectations/">https://www.coindesk.com/markets/2022/04/06/metaverse-majors-struggle-as-user-base-falls-short-of-market-expectations/</a>
+Metaverse Majors Struggle as User Base Falls Short of Market Expect...
+Decentraland, Axie Infinity and The Sandbox have larger valuations and fewer active users than non-blockchain games.
+Metaverse Majors Struggle as User Base Falls Short of Market Expect...
+The article discusses a lack of organic growth that keeps users in the game. This makes me wonder what is meant by organic growth?
+I also wonder how DCL had the lowest DAU (978) and the lowest percentage of change (25.68%) of the three mentioned in the article. The three are SAND, AXS, and MANA. 
+Canessa — 05/28/2022
+My guess is organic growth is slower growth over time by individuals onboarding without one specific catalyst like Mark Z saying &quot;Meta&quot; last year.
+Canessa — 05/28/2022
+I read an interesting article recently that gave credit to our wearable market for supporting the price of mana. We&#39;re all still minting and buying wearables, and that&#39;s probably kept the price at a higher point. Anyone have any insight on the wearables market in Sandbox? *Edit, I said the price of Ice, not Mana <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128578;"
+    title="slight_smile"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f642.svg"> 
+awedjob — 05/28/2022
+This is incorrect
+Mana didn’t have the highest token price.
+Mana had the lowest percentage of change from the other two.</span></div><div class=chatlog__embed><div class="chatlog__embed-color-pill chatlog__embed-color-pill--default"></div><div class=chatlog__embed-content-container><div class=chatlog__embed-content><div class=chatlog__embed-text><div class=chatlog__embed-title><a class=chatlog__embed-title-link href="https://www.coindesk.com/markets/2022/04/06/metaverse-majors-struggle-as-user-base-falls-short-of-market-expectations/"><div class="chatlog__markdown chatlog__markdown-preserve">Metaverse Majors Struggle as User Base Falls Short of Market Expect...</div></a></div><div class=chatlog__embed-description><div class="chatlog__markdown chatlog__markdown-preserve">Decentraland, Axie Infinity and The Sandbox have larger valuations and fewer active users than non-blockchain games.</div></div></div><div class=chatlog__embed-thumbnail-container><a class=chatlog__embed-thumbnail-link href=https://images-ext-1.discordapp.net/external/HDs-3yvrbLyfXfBLpuKbETyAlOI8-RO4-4cr2bUBf6M/https/www.coindesk.com/resizer/uw178GmBj5eqQ-q9NQ585rZKj7A%3D/1200x628/center/middle/cloudfront-us-east-1.images.arcpublishing.com/coindesk/C5GUMQU7TNH47GR7EMKLKH6QOU.png> <img class=chatlog__embed-thumbnail src=https://images-ext-1.discordapp.net/external/HDs-3yvrbLyfXfBLpuKbETyAlOI8-RO4-4cr2bUBf6M/https/www.coindesk.com/resizer/uw178GmBj5eqQ-q9NQ585rZKj7A%3D/1200x628/center/middle/cloudfront-us-east-1.images.arcpublishing.com/coindesk/C5GUMQU7TNH47GR7EMKLKH6QOU.png alt=Thumbnail loading=lazy data-canonical-url="https://www.coindesk.com/resizer/uw178GmBj5eqQ-q9NQ585rZKj7A=/1200x628/center/middle/cloudfront-us-east-1.images.arcpublishing.com/coindesk/C5GUMQU7TNH47GR7EMKLKH6QOU.png"> </a></div></div></div></div></div></div></div><div id=chatlog__message-container-998977290983710801 class=chatlog__message-container data-message-id=998977290983710801><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:39 AM">8:39 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>This is very telling. If it’s wearables and not, say LAND, that is reducing the volatility of MANA.
+Perhaps it’s both?
+awedjob — 05/28/2022
+Link to this article?
+Canessa — 05/28/2022
+I dislike that they compare Decentraland to Fortnite. The &quot;gate&quot; to enter Decentraland is very narrow... meaning to get new users not only do they have to want to come on board, they have to transition from Web2 to Web3. I think new users will be intimidated by creating wallets and entering (and maybe they enter as a guest temporarily). Also Fortnite and other gaming platforms appeal to young masses (many people onboard as teenagers) I&#39;m not sure it&#39;s ethical to market DCL to a younger user base, but dang, that would be good for business.
+Canessa — 05/28/2022
+I&#39;ll try and find it again
+Basically we need MrBeast or Dream to enter DCL <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#129315;"
+    title="rofl"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f923.svg">
+awedjob — 05/28/2022
+As a non-gamer I have no idea what this means.
+Canessa — 05/28/2022
+We need a spazzy YouTuber to come on board <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128077;"
+    title="thumbsup"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44d.svg">
+awedjob — 05/28/2022
+Capital investments into MANA are expressed as LAND, names, and wearables. What are the numbers for each of those?
+Wearables: 
+
+<a href="https://twitter.com/stateless_eth/status/1521320576832643074?s=21&amp;t=cdta55qFJFGBbUU2PGrc_A">https://twitter.com/stateless_eth/status/1521320576832643074?s=21&amp;t=cdta55qFJFGBbUU2PGrc_A</a>
+
+stateless.eth (@stateless_eth)
+April 2022 Top 10 Decentraland Creators by Total MANA sales of new items. There were 13,035 New Item Sales totalling 27,609 MANA #Decentraland #Wearables
+Image
+
+Twitter•05/02/2022
+April: 
+13,035 New Item Sales
+27,609 MANA
+Canessa — 05/28/2022
+And these are just transactions, it doesn&#39;t take into account the mana that&#39;s being bought but not utilized in a purchase
+But I think a healthy mana ecosystem (wearables, names, land, etc) prevents the token from falling too hard
+awedjob — 05/28/2022
+27,600 MANA is the price of a 1x2 estate close to genesis plaza.
+I’m looking for a bright line that bisects all three. Like the DOW or S&amp;P 500
+What is the state of the DCL economy? So we can accurately determine our current situation.</span></div><div class=chatlog__embed><div class=chatlog__embed-color-pill style=background-color:rgba(29,161,242,255)></div><div class=chatlog__embed-content-container><div class=chatlog__embed-content><div class=chatlog__embed-text><div class=chatlog__embed-author-container><img class=chatlog__embed-author-icon src=https://images-ext-1.discordapp.net/external/EqmmSWpPHZBK_4_WnQzEuKREBv50v5sOgysrFZ3CKd8/https/pbs.twimg.com/profile_images/1543099290645843968/qgGq1HxD_400x400.jpg alt="Author icon" loading=lazy onerror="this.style.visibility='hidden'" data-canonical-url=https://pbs.twimg.com/profile_images/1543099290645843968/qgGq1HxD_400x400.jpg> <a class=chatlog__embed-author-link href=https://twitter.com/stateless_eth><div class=chatlog__embed-author>stateless.eth (@stateless_eth)</div></a></div><div class=chatlog__embed-description><div class="chatlog__markdown chatlog__markdown-preserve">April 2022 Top 10 Decentraland Creators by Total MANA sales of new items.  There were 13,035 New Item Sales totalling 27,609 MANA #Decentraland #Wearables</div></div></div></div><div class="chatlog__embed-images chatlog__embed-images--single"><div class=chatlog__embed-image-container><a class=chatlog__embed-image-link href=https://images-ext-1.discordapp.net/external/qJrwwR3MR2BPpHkqjfvhvZkqLmeXOHm1socSJPr-Axw/https/pbs.twimg.com/media/FRzQOfcaIAA4U_L.jpg> <img class=chatlog__embed-image src=https://images-ext-1.discordapp.net/external/qJrwwR3MR2BPpHkqjfvhvZkqLmeXOHm1socSJPr-Axw/https/pbs.twimg.com/media/FRzQOfcaIAA4U_L.jpg alt=Image loading=lazy data-canonical-url=https://pbs.twimg.com/media/FRzQOfcaIAA4U_L.jpg> </a></div></div><div class=chatlog__embed-footer><img class=chatlog__embed-footer-icon src=https://images-ext-1.discordapp.net/external/bXJWV2Y_F3XSra_kEqIYXAAsI3m1meckfLhYuWzxIfI/https/abs.twimg.com/icons/apple-touch-icon-192x192.png alt="Footer icon" loading=lazy data-canonical-url=https://abs.twimg.com/icons/apple-touch-icon-192x192.png> <span class=chatlog__embed-footer-text> Twitter • 5/2/2022 7:47 PM </span></div></div></div></div></div></div><div id=chatlog__message-container-998977392590721234 class=chatlog__message-container data-message-id=998977392590721234><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:39 AM">8:39 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>Canessa — 05/28/2022
+Good question... A few years ago land was the only utility that Mana had. Now we need it to submit a wearable, buy a wearable, buy a name, buy land. The more mana sinks we have, the better the economy will be.
+awedjob — 05/28/2022
+This is @&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; ‘s point. I’m not that spazzy so I dunno if ABCDecentraland is going to bring in new users. @tobik is pretty spazzy.
+Canessa — 05/28/2022
+But it still goes back to the original issue, 1) how do we bring new users to DCL 2) How do we keep them in DCL
+Canessa — 05/28/2022
+Brother, have you watched any gaming YouTubers??? I haven&#39;t watched Tobik, but you and I are outmatched. Let&#39;s hire your middle schoolers to help.
+awedjob — 05/28/2022
+To these points: how many new users come into DCL, how many stay, for how long, and why? Also why do others leave?
+Canessa — 05/28/2022
+I checked out Tobik.... he&#39;s what we need <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128077;"
+    title="thumbsup"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44d.svg">
+awedjob — 05/28/2022
+This is why I am working on creating DCL NFT gift cards!
+ckbubbles — 05/28/2022
+I think if the barriers to crypto weren’t so much more ppl would adopt and be here 
+Like just saying you need a crypto wallet, prolly negates a lot of ppl right there
+awedjob — 05/28/2022
+I sell robux and vbux gift cards in my Subida store at school. I drive to 3 different Target stores and 2 different Cub foods to find $10 cards and they are ALWAYS sold out.
+ckbubbles — 05/28/2022
+Don’t even get me started on mana conversion from eth to poly
+Canessa — 05/28/2022
+100% ck, as soon as I start telling people DCL is crypto based they are turned off, because their vast knowledge of reading a CNN headline three years ago tells them everything about cypto <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#129315;"
+    title="rofl"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f923.svg"> <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#129402;"
+    title="pleading_face"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f97a.svg">
+ckbubbles — 05/28/2022
+Yes exactly canessa, we need to make it less scary, unknown, and difficult seeming 
+awedjob — 05/28/2022
+Is @tobik in here?
+Canessa — 05/28/2022
+In my opinion the YouTube space is the way to educate people.
+awedjob — 05/28/2022
+I’m not Discord frens with him. Anyone?
+Canessa — 05/28/2022
+Not me
+awedjob — 05/28/2022
+I will gladly shower wearables on a 16 year old who raves about DCL
+Canessa — 05/28/2022
+We need a robust YouTube campaign to help the algos of DCL creators. If we all followed, liked subscribed, and shared on a regular basis that would help a lot</span></div></div></div></div><div id=chatlog__message-container-998977495489577032 class=chatlog__message-container data-message-id=998977495489577032><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:39 AM">8:39 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>awedjob — 05/28/2022
+This just in, a 1x1 parcel in DCL just sold for $2,700
+
+<a href="https://twitter.com/dclland/status/1530552180859621377?s=21&amp;t=cdta55qFJFGBbUU2PGrc_A">https://twitter.com/dclland/status/1530552180859621377?s=21&amp;t=cdta55qFJFGBbUU2PGrc_A</a>
+
+Decentraland LAND Bot (@DCLLand)
+Ask @Sanya_GK was purchased for 1.5050 $WETH ($2,687.06 USD) by <a href="https://t.co/w82I0b27Oa">https://t.co/w82I0b27Oa</a> from <a href="https://t.co/1HedDWoAC8">https://t.co/1HedDWoAC8</a> #decentraland #land #parcel #estate #mana
+Image
+
+Twitter•05/28/2022
+ckbubbles — 05/28/2022
+Omggg
+Canessa — 05/28/2022
+Niiice
+ckbubbles — 05/28/2022
+I need to bid on some land
+And yes <span class="chatlog__markdown-mention" title="canessa.">@Canessa</span> I wonder if there’s a way to try and reach out to bigger YouTubers across other vertices like gaming or tech, and see if we can inspire them to join. And then help spread the word?
+If we really needed to, maybe even pay them?
+Canessa — 05/28/2022
+True... I mean, most Youtubers accept sponsorship to support their channel. Not sure how much that would cost. And IMHO if we got a bunch of new gamers here, we still have our original problem, how do we keep them, and get them to explore DCL.
+We need a list of our DCL Fam Youtubers
+ckbubbles — 05/28/2022
+Yeah there’s really those two big huddles right? 1. How do we get awareness and interest to join/jump in 2. How do we keep them here and engaged
+Canessa — 05/28/2022
+CK, can I ask you a question about that? It might support a theory I&#39;m working on <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128578;"
+    title="slight_smile"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f642.svg">
+ckbubbles — 05/28/2022
+And yes we need a list of the YouTubers for sure! Maybe <span class="chatlog__markdown-mention" title="sinfulmeatstick">@SinfulMeatStick.eth</span> can help w this!?
+Canessa — 05/28/2022
+Yes Sinful will know <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128578;"
+    title="slight_smile"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f642.svg">
+ckbubbles — 05/28/2022
+Yes ask away love!
+Canessa — 05/28/2022
+Ok, what brought YOU here?
+ckbubbles — 05/28/2022
+Hehe grimes concert
+Canessa — 05/28/2022
+And then where did you go?
+ckbubbles — 05/28/2022
+It was at the aroroboros portal to boson, so I def wandered around boson protocol and then around the mvfw area
+Then I discovered the events/places tabs and found babydolls on the following Thursday
+Canessa — 05/28/2022
+Was there a certain event that really triggered you to keep coming back?
+Or was it an assortment of events?</span></div><div class=chatlog__embed><div class=chatlog__embed-color-pill style=background-color:rgba(29,161,242,255)></div><div class=chatlog__embed-content-container><div class=chatlog__embed-content><div class=chatlog__embed-text><div class=chatlog__embed-author-container><img class=chatlog__embed-author-icon src=https://images-ext-1.discordapp.net/external/s-Xe8O3UBLfF4C4bbllFkmOcWm_KYP2lk-t5BHrirwc/https/pbs.twimg.com/profile_images/1403933754268086273/lnXR_vDN_400x400.jpg alt="Author icon" loading=lazy onerror="this.style.visibility='hidden'" data-canonical-url=https://pbs.twimg.com/profile_images/1403933754268086273/lnXR_vDN_400x400.jpg> <a class=chatlog__embed-author-link href=https://twitter.com/DCLLand><div class=chatlog__embed-author>Decentraland LAND Bot (@DCLLand)</div></a></div><div class=chatlog__embed-description><div class="chatlog__markdown chatlog__markdown-preserve">Ask @Sanya_GK was purchased for 1.5050 $WETH ($2,687.06 USD) by <a href="https://t.co/w82I0b27Oa">https://t.co/w82I0b27Oa</a> from <a href="https://t.co/1HedDWoAC8">https://t.co/1HedDWoAC8</a> #decentraland #land #parcel #estate #mana</div></div></div></div><div class="chatlog__embed-images chatlog__embed-images--single"><div class=chatlog__embed-image-container><a class=chatlog__embed-image-link href=https://images-ext-1.discordapp.net/external/W0ENaEFtl6YfgBnrZkWwGV48B4Dn5f2hHr96ZD6x74A/https/pbs.twimg.com/media/FT2dGTAWIAIdxxn.png> <img class=chatlog__embed-image src=https://images-ext-1.discordapp.net/external/W0ENaEFtl6YfgBnrZkWwGV48B4Dn5f2hHr96ZD6x74A/https/pbs.twimg.com/media/FT2dGTAWIAIdxxn.png alt=Image loading=lazy data-canonical-url=https://pbs.twimg.com/media/FT2dGTAWIAIdxxn.png> </a></div></div><div class=chatlog__embed-footer><img class=chatlog__embed-footer-icon src=https://images-ext-1.discordapp.net/external/bXJWV2Y_F3XSra_kEqIYXAAsI3m1meckfLhYuWzxIfI/https/abs.twimg.com/icons/apple-touch-icon-192x192.png alt="Footer icon" loading=lazy data-canonical-url=https://abs.twimg.com/icons/apple-touch-icon-192x192.png> <span class=chatlog__embed-footer-text> Twitter • 5/28/2022 7:10 AM </span></div></div></div><div class=chatlog__embed><div class=chatlog__embed-color-pill style=background-color:rgba(255,255,255,255)></div><div class=chatlog__embed-content-container><div class=chatlog__embed-content><div class=chatlog__embed-text><div class=chatlog__embed-title><a class=chatlog__embed-title-link href=https://t.co/w82I0b27Oa><div class="chatlog__markdown chatlog__markdown-preserve">yanchar2 - Profile | OpenSea</div></a></div><div class=chatlog__embed-description><div class="chatlog__markdown chatlog__markdown-preserve">Check out yanchar2&#39;s NFTs on OpenSea, the largest marketplace for crypto collectibles.</div></div></div><div class=chatlog__embed-thumbnail-container><a class=chatlog__embed-thumbnail-link href=https://images-ext-1.discordapp.net/external/FXeDWi1-PTKOIc_-hHuU-cQ0tAlkNID6k4QxHilcdZY/https/storage.googleapis.com/opensea-static/opensea-profile/27.png> <img class=chatlog__embed-thumbnail src=https://images-ext-1.discordapp.net/external/FXeDWi1-PTKOIc_-hHuU-cQ0tAlkNID6k4QxHilcdZY/https/storage.googleapis.com/opensea-static/opensea-profile/27.png alt=Thumbnail loading=lazy data-canonical-url=https://storage.googleapis.com/opensea-static/opensea-profile/27.png> </a></div></div></div></div><div class=chatlog__embed><div class=chatlog__embed-color-pill style=background-color:rgba(255,255,255,255)></div><div class=chatlog__embed-content-container><div class=chatlog__embed-content><div class=chatlog__embed-text><div class=chatlog__embed-title><a class=chatlog__embed-title-link href=https://t.co/1HedDWoAC8><div class="chatlog__markdown chatlog__markdown-preserve">0x214ba11ed6ab3432d7200a375e2d5916700b44bd - Profile | OpenSea</div></a></div><div class=chatlog__embed-description><div class="chatlog__markdown chatlog__markdown-preserve">Check out 0x214ba11ed6ab3432d7200a375e2d5916700b44bd&#39;s NFTs on OpenSea, the largest marketplace for crypto collectibles.</div></div></div><div class=chatlog__embed-thumbnail-container><a class=chatlog__embed-thumbnail-link href=https://images-ext-1.discordapp.net/external/tH9ONnyX_QyWPjV5Q9vSq8IolIN_DApR_VrXQ6O1XGE/https/storage.googleapis.com/opensea-static/opensea-profile/4.png> <img class=chatlog__embed-thumbnail src=https://images-ext-1.discordapp.net/external/tH9ONnyX_QyWPjV5Q9vSq8IolIN_DApR_VrXQ6O1XGE/https/storage.googleapis.com/opensea-static/opensea-profile/4.png alt=Thumbnail loading=lazy data-canonical-url=https://storage.googleapis.com/opensea-static/opensea-profile/4.png> </a></div></div></div></div></div></div></div><div id=chatlog__message-container-998977640570564678 class=chatlog__message-container data-message-id=998977640570564678><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:40 AM">8:40 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ckbubbles — 05/28/2022
+At babydolls that thurs, I was heavy lurk, everyone was planning shots at absolute the next day someone was being interviewed
+It blew my mind
+And so I typed in chat hey yall or something heh
+Canessa — 05/28/2022
+I remember that! <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128578;"
+    title="slight_smile"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f642.svg">
+ckbubbles — 05/28/2022
+And tang spoke back to me!
+awedjob — 05/28/2022
+Was it Tang that was being interviewed?
+ckbubbles — 05/28/2022
+I can’t remember who now heh bc I didn’t know anyone except tang
+awedjob — 05/28/2022
+I remember that moment! Did I offer you boots?
+ckbubbles — 05/28/2022
+I had been in another location before babydolls that thurs and saw tang talking to someone else, so I followed her on twitter, then at babydolls the following day or so I recognized the name again 
+Canessa — 05/28/2022
+And then you came back for the Absolut event?
+ckbubbles — 05/28/2022
+Yes! I showed up for the shots hah and the rest is history!
+Canessa — 05/28/2022
+Why did you keep coming back to the Absolut event though?
+ckbubbles — 05/28/2022
+I don’t think I got wearable until the absolute hangs
+ckbubbles — 05/28/2022
+Well Friday was so fun at absolut! I mean taking shots irl w ppl in dcl was a new life experience
+awedjob — 05/28/2022
+I am often lurking/hanging out at the DH so I prolly am misremembering
+Canessa — 05/28/2022
+Ok.... I&#39;ll explain my theory... brb....
+ckbubbles — 05/28/2022
+And everyone was so nice and so friendly
+We partied all day and night, and I didn’t want it to end
+And then the next day when I came back everyone remembered me, it blew me away
+And it was just as much fun, and I was learning so much ab this place by asking and y’all being kind enough to answer and entertain!
+And each day I stayed I gained more, learned more. And really genuinely felt like I belonged so quickly
+awedjob — 05/28/2022
+I was actively preparing my event for Wisher the following week and I kept coming back to Absolut. Having the Dolls there was a huge draw for me.
+ckbubbles — 05/28/2022
+I remember at one point someone saying ck you’re really one of us
+awedjob — 05/28/2022
+This person to person connection is key.
+awedjob — 05/28/2022
+A need to belong is a strong motivator
+Canessa — 05/28/2022
+My background is in human behaviorism so I always overthink the &quot;why&quot; of what humans do. In my personal belief, we humans need longer, multi-day events to become really onboarded into DCL. Why? Because we&#39;re building habits, and breaking down comfort zones. When you came back the next day to Absolut, you were already building a habit. But you also had a comfort zone. You had a place you &quot;belonged&quot; and you knew some of the people by then. I look at a few events that have onboarded users in a higher percentage than regular day to day events. Fashion week, the Absolut build, Christmas, but most of all, the Metaverse Festival. When I took a poll in February the #1 thing that brought people here was the Metaverse Festival. Why? Because we humans need enough time to get comfortable in a place to want to come back. And condense that into a few short days, and you&#39;ve got a recipe for new users.</span></div></div></div></div><div id=chatlog__message-container-998977769423777933 class=chatlog__message-container data-message-id=998977769423777933><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:41 AM">8:41 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ckbubbles — 05/28/2022
+Yess you’re so right, it makes a lot of sense
+I hear so many talk ab the meta festival as their beginnings too
+And even w me and the grimes concert. I was engaged in the discord for weeks before. And joined dcl days before the show to acclimate myself into the movements and locations
+Of the platform
+Canessa — 05/28/2022
+That&#39;s awesome CK!
+ckbubbles — 05/28/2022
+But no one really hung out or talked in dcl at the show
+Canessa — 05/28/2022
+We were all on Discord!
+ckbubbles — 05/28/2022
+It was only an hour unless you rf and start the mix over
+Which I rf for like 2 days haha
+To I could listen again hehe
+Canessa — 05/28/2022
+Awe, that concert was amazing
+awedjob — 05/28/2022
+If there was better voice chat in DCL you may have been exclusively in DCL?
+ckbubbles — 05/28/2022
+Hmm idk I think adding voice as an expected first thing is intimidating
+awedjob — 05/28/2022
+I was mostly alone during MVFW. I remember @TheGoldGuy invited me to a Pangea event but I missed all the community events. I didn’t know about them. I knew where the strips were so I walked around and explored.
+ckbubbles — 05/28/2022
+Esp being female born and not identifying w all the time, I’ve had too many bad experiences w online gaming to just start w voice 
+Yeah I wish I came in sooner to mvfw to check out other events. And the concert was SO good canessa, I love grimes sm
+Canessa — 05/28/2022
+I don’t think I want to voice chat in DCL to be honest. I like living under my rock. It’s cold and shady here.
+ckbubbles — 05/28/2022
+Hehe
+awedjob — 05/28/2022
+It doesn’t need to be a first thing. Or even a thing for everyone. I think having it there keeps people in world and connects in a way that is still not possible with visuals alone. Think about our adventures on Mondays. I think back to Finding Whimsy and being able to talk to everyone regardless of where in world we were.
+Canessa — 05/28/2022
+ckbubbles — 05/28/2022
+There’s are smaller more intimate times I’d prefer it now, whimsy prolly being the largest I’d be comfortable chatting in
+But I think all chat capabilities should be available to make it inclusive of all ways people could partake and enjoy dcl 
+Canessa — 05/28/2022
+I think voice chat is actually a huge barrier for some. I have friends who identify with a character which may be different than their day to day gender, and the expectation to speak would probably force them to leave the area <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#129402;"
+    title="pleading_face"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f97a.svg"></span></div></div></div></div><div id=chatlog__message-container-998977926693408768 class=chatlog__message-container data-message-id=998977926693408768><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:41 AM">8:41 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>awedjob — 05/28/2022
+This takes me back to my training as an educator. Different exceptionalities and different modalities. We all come at an experience with a unique set of tools.
+ckbubbles — 05/28/2022
+Yes, and and same for queer ppl or trans ppl, voice can be a part of disclosure some might not be wanting or ready for 
+awedjob — 05/28/2022
+I guess the asynchronous nature that still exists in the metaverse leaves me yearning for more connection.
+Canessa — 05/28/2022
+Exactly! And DCL might be the one place they truly get to be their real persona.
+ckbubbles — 05/28/2022
+Exactly!
+awedjob — 05/28/2022
+slow nods
+ckbubbles — 05/28/2022
+The tools need to be open enough to allow those who utilize it to express all the ways they want, but also allow a choice in its use for those who do not
+awedjob — 05/28/2022
+I had not considered this. Thank you for sharing it.
+awedjob — 05/28/2022
+Yes! I love that I can mute the nattering shiller who 19 times a minute tells me about their stream and their giveaway.
+ckbubbles — 05/28/2022
+Ofc! We don’t know what we don’t know until we experience or hear it sometimes. So I think having as many diverse perspectives in this space will help w a lot of the spots we may not see or know
+Yes we should be allowed to mute others. Huge bonus in online games for me
+They brings up another point I hadn’t thought ab…
+awedjob — 05/28/2022
+The benefits of web3 trustless, anonymous, public, indestructible, accountability
+ckbubbles — 05/28/2022
+As more adopt the space, the kindness utopia that currently exists here might shift
+Canessa — 05/28/2022
+I know for a fact there are people who will leave if voices are used. Having a safe space is more important… I think we need to tread carefully with the expectations of speaking.
+ckbubbles — 05/28/2022
+Yes exactly ^
+ckbubbles — 05/28/2022
+And I don’t mean to say this to be negative I just mean how do we tackle that as a topic
+In our welcome package or greetings we can bring it up
+awedjob — 05/28/2022
+True.
+ckbubbles — 05/28/2022
+Explain what’s been created here 
+How we want to keep the integrity of it
+awedjob — 05/28/2022
+Identify the current situation and address it. Note the challenges. Propose solutions that engage all stakeholders.
+ckbubbles — 05/28/2022
+Not the same thing but kind of like how discords have the rules around no bad stuff heh but w less rigid here are rules way
+Maybe a creed?
+A saying/motto
+Canessa — 05/28/2022
+I think whatever we find irl we’ll find here. There will be good people and greedy people. We can’t control that. We can only control that we are doing our best to build and grow it.
+ckbubbles — 05/28/2022
+A pledge/oath
+awedjob — 05/28/2022
+Powerful! YES!!
+awedjob — 05/28/2022
+In Ariely’s predictably irrational he talks about the importance of oaths.
+ckbubbles — 05/28/2022
+It’s like an unwritten contract we all opt into
+awedjob — 05/28/2022
+I was going to make every recipient of a flower crown repeat the faerie oath
+ckbubbles — 05/28/2022
+Be a good person, be kind, grow and learn together
+awedjob — 05/28/2022
+I only had Missmoon say it though
+ckbubbles — 05/28/2022
+Hehe so cute
+awedjob — 05/28/2022
+When I wear this crown I will be a helpful Fae…
+Probably best that I couldn’t find it and was so busy with a million other things at the time.
+When I charge in with my heart in my hand it sometimes scares other people away.
+ckbubbles — 05/28/2022
+Yeah I can relate to that heh
+awedjob — 05/28/2022
+I will add to the current situation description, a utopia of helpful people filled with optimism.
+Or something like that.</span></div></div></div></div><div id=chatlog__message-container-998978597849157742 class=chatlog__message-container data-message-id=998978597849157742><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:44 AM">8:44 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>Canessa — 05/28/2022
+Does that fence us in too much? Utopia’s a hard standard to live up to, and we all have our own theories about this place.
+ckbubbles — 05/28/2022
+I would prolly replace utopia w “a world”
+awedjob — 05/28/2022
+I’m support of voice, it is now, that <span class="chatlog__markdown-mention" title="canessa.">@Canessa</span> and @tangpoko and <span class="chatlog__markdown-mention" title="ckbubbles">@ckbubbles</span> are appearing on Twitch streams and in spaces that I feel even more connected to you. Used in a supportive environment with appropriate controls, it can deepen relationships.
+Bokkeh — 05/28/2022
+Word
+ckbubbles — 05/28/2022
+I think it should be avail but not an expectation
+awedjob — 05/28/2022
+“In a world…”
+awedjob — 05/28/2022
+Of course not an expectation! It isn’t an expectation now. It’s available now and most don’t use it. But when I have, I have always made a connection. Discord has voice and video available now and it is not expected. Gathertown has voice, video, screen sharing.
+Once people come into the world, we want to keep them there. That keeps them engaged and more likely to return.
+ckbubbles — 05/28/2022
+And the platform being so social that connection is important
+tangpoko — 05/28/2022
+thank you <span class="chatlog__markdown-mention" title="awedjob">@AwedJob</span> - I am  getting used to voice chatting but i am still 100x more comfortable in text.  the DCL chat does leave something to be desired. I find I make much deeper connections chatting (in text) in small Discord groups like this.  But maybe that’s like real life… you go to a club with your friends and have an amazing shared experience that brings everyone closer. But then you choose a few to have a more intimate gathering with to make deeper connections.   Anyway my point is that I already feel like I know you and CK much better after reading this thread! 
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+Yep! I vote EpicMasher and/or NFT Gospel
+ArtReYou — 05/28/2022
+Video streaming should be way more easier for all Land owners
+srJH — 05/28/2022
+being that this server doesn&#39;t include any new new citizens of DCL. I wonder, is there a way to create a secondary server that we can direct new users to and a way to to link the two via channels where new users could go and ask questions or hop in a voice channel(if they choose to). and maybe a way to alert us here(where there is plenty of experience in many different topics). Im no discord wizard, but is it possible to get alerts/notifications in one server from another?</span></div></div></div></div><div id=chatlog__message-container-998978713163149362 class=chatlog__message-container data-message-id=998978713163149362><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:44 AM">8:44 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>srJH — 05/28/2022
+EpicSmasher is always a good energetic face. i appreciate this very much about him
+I totally replied to the wrong message <span class="chatlog__markdown-mention" title="ckbubbles">@ckbubbles</span> 
+but i have thought about this too. as much as we want to see more onboarding to dcl i do wonder how this smallish world will ever be the same after more mass adoption of DCL takes place
+srJH — 05/28/2022
+I&#39;m also still becoming more accustom to using voice chat, i like typing in text chat more rn. Initially, i would only participate in voice chat if it was a v small group. I&#39;m starting to finally break out of that after a few months. However it might be worth noting this would not be the case if there wasn&#39;t so many opportunities to to so.
+Maryana — 05/28/2022
+Sent him an invite
+awedjob — 05/28/2022
+The culture and the foundation it’s built on can greatly determine the direction and longevity of a space.
+awedjob — 05/28/2022
+Plz clarify what you mean by “However it might be worth noting this would not be the case if there wasn&#39;t so many opportunities to to so.”
+ALPHAANGELS — 05/28/2022
+I prefer voice chat.. I like reading people.. I get a better read when I can hear tone and voice.. during parties, of course, Texting is a must..
+ALPHAANGELS — 05/28/2022
+KevinOnEarth, PeanutButta, JTV, TheCryptoTengu, SinfulMeatSticks, BrandonManus, Veritas, Loganthedude and maybe more that I don’t know
+@brandonmanus.eth <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128064;"
+    title="eyes"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f440.svg">
+ckbubbles — 05/28/2022
+Roachkilla, empress raeon, Billy, newjeneration, neyyyhaaa, and maryana 
+srJH — 05/28/2022
+This is a great point
+srJH — 05/28/2022
+I mean I wouldn’t have had the opportunity to get accustomed to voice chat if I didn’t have so many opportunities to do so(voice chat in discord servers, Twitter spaces, etc.)
+awedjob — 05/28/2022
+Thank you. I understand more clearly now.
+awedjob — 05/28/2022
+What do you like about voice chat?
+ALPHAANGELS — 05/28/2022
+I like to read energy .. voice chat helps me get a better read and Im able to understand who I’m with better.. text is fun and convenient but you can’t know what someone exactly means by text alone..
+Immutable_Nodes — 05/28/2022
+I agree
+It’s more personal</span></div></div></div></div><div id=chatlog__message-container-998978792238366801 class=chatlog__message-container data-message-id=998978792238366801><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:45 AM">8:45 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>ALPHAANGELS — 05/28/2022
+I’m very good at picking up what people want to say but can’t find the words to express.. I can usually sync in with them and get on the same page when using voice chat
+ALPHAANGELS — 05/28/2022
+YES <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128079;&#127996;"
+    title="clap_tone2"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f44f-1f3fc.svg"><img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#129346;"
+    title="champagne_glass"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f942.svg">
+awedjob — 05/28/2022
+Nuance is much clearer via live voice communication. Some people see it as a deal breaker though. I think about people like Agness or Moxy who may have difficulty participating in text chat. Using voice chat for someone who has difficulty using their hands is a freeing option. Different modalities need different entry points.
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+I 100% agree
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+I&#39;m planning on making a video about my DCL story. My current youtube following doesnt like when I post about NFTs and DCL, but I&#39;m aiming to make a vid that creates FOMO and regret for missing the last year of it. 
+awedjob — 05/28/2022
+Do you think your most recent release party for your V2 body paint wearable will be the &quot;Killer App&quot; for that FOMO? You were talking during @shelleyvan  &amp; @Dhino14&#39;s space about an epiphany of sorts you had recently.
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+Hmmmm.... I wish I could remember what I was talking about.
+awedjob — 05/28/2022
+It&#39;s recorded. The gist of it was, you had spoken to many ppl who would tell you privately that they wanted to be painted but never had the courage to take that leap. Now with the wearable, people can virtually leap and try it out.
+@shelleyvan mentioned a moment of modesty and apprehension but then quickly got over it.
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+ah right
+awedjob — 05/28/2022
+That freedom of expression is something many people want. Once they get a taste of it, they will want more.
+ckbubbles — 05/28/2022
+DCL really is a creative playground imo, and you don’t need to be an artist or have a creative career to take part. Just ideas and being a good person. And obviously lots of technical creation happening too
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+I feel like there&#39;s this little roadblock that people need to get past, everyone, normies, and active DCLers. They need to shed the &quot;How can I benefit from this?&quot; attitude, and adapt a &quot;What can I offer?&quot; mentality.
+ckbubbles — 05/28/2022
+Yes that^
+More what opportunities can I have to help build and create this new world, and less what opportunities are there to make money
+Bc once the world is big enough then money would in theory come
+awedjob — 05/28/2022
+I was part of a space of NFT artists this morning. I was, as always, talking up DCL. Many there expressed apprehension and overwhelm with all they had to go through just to get into DCL. So I am making a &quot;Basics&quot; video for them about virtual spaces using Mozilla Hubs. It&#39;s what I use with my K-8 students.
+ckbubbles — 05/28/2022
+Pls share and if I can help offer an insights or perspective I’m here in anyway!</span></div></div></div></div><div id=chatlog__message-container-998978873846935562 class=chatlog__message-container data-message-id=998978873846935562><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:45 AM">8:45 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>awedjob — 05/28/2022
+play in general and transformative play in particular is good for making this flip I think.
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+Yeah it&#39;s funny how we all are guilty of sitting on our asses. I likely wouldnt be here if I didnt have my hand held.
+Adults need to resurrect the wonder of a child
+awedjob — 05/28/2022
+I offered my time to everyone in the spaces today. I will hold their hand and show them the beauty and wonder that is the metaverse. I will also show them the warts.
+awedjob — 05/28/2022
+A - fucking - men
+ckbubbles — 05/28/2022
+But that’s how life is right? We learn more and are rewarded when we are guided at times and once they are in I think that wonder in inevitable
+ALPHAANGELS — 05/28/2022
+I wouldn’t be here without the training and support either .. <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128591;&#127995;"
+    title="pray_tone1"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f64f-1f3fb.svg"><img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="❤️‍&#128293;"
+    title="heart_on_fire"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/2764-fe0f-200d-1f525.svg">
+awedjob — 05/28/2022
+We stand on the shoulders of others who came before us.
+ckbubbles — 05/28/2022
+Not to speak as if my experience is universal at all, but I wouldn’t have accomplished so much here w out the guidance and wonder/drive
+awedjob — 05/28/2022
+If we had to learn how to do everything from scratch, we&#39;d still be living in caves.
+ckbubbles — 05/28/2022
+It’s your world to make tbh
+In as big or small ways
+ALPHAANGELS — 05/28/2022
+Agreed <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#129346;"
+    title="champagne_glass"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f942.svg"> we are all drops within this ocean.. we are still the ocean <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#127754;"
+    title="ocean"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f30a.svg">
+awedjob — 05/28/2022
+This is a great power and a great responsibility
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+You know, the story of my virtual Delorean, I rented one in real life to bring people to my art show. they could sit in it and take photos and videos. I knew they wouldnt come if there wasn&#39;t something familiar, and then they&#39;d stick around to see my art. It worked. maybe we need something familiar that people can &quot;benefit&quot; from and then they stick around to discover the Wonder of it all.
+ckbubbles — 05/28/2022
+We’d need to define benefit
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+definitely
+awedjob — 05/28/2022
+Excellent idea. Agree with <span class="chatlog__markdown-mention" title="ckbubbles">@ckbubbles</span> that we must define that term, &quot;benefit&quot;
+ckbubbles — 05/28/2022
+Bc I’m sure we all have varying ideas of that
+But I’m sure there’s common ground
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+People play ICE poker for the benefit of it, but most of those delegates don&#39;t really step outside the casino.
+And then I watch owners complain about delegates that cheat and it&#39;s hard to find honest players
+awedjob — 05/28/2022
+Let&#39;s stage a flash mob in a casino</span></div></div></div></div><div id=chatlog__message-container-998978955296133191 class=chatlog__message-container data-message-id=998978955296133191><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:45 AM">8:45 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+but I&#39;ve found if you delegate regular users, they dont cheat.
+awedjob — 05/28/2022
+and jolt them into a state of wonder
+I&#39;m an instigator
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+there&#39;s even a disconnect within DCL
+ckbubbles — 05/28/2022
+Yeah I don’t know much ab the ice world tbh, I respect they bring in numbers. And I go see performances there, but I’m not into casino games
+awedjob — 05/28/2022
+There was discussion about this on B-Verse Bonfire this past Thursday night. Decentral Games claims 60% of all Daily Active Users in their DAO proposal currently in review.
+ckbubbles — 05/28/2022
+Yeah I heard it was for a lot of $$$ too I need to read it
+awedjob — 05/28/2022
+I was like, holy hell! If that&#39;s true then what part of that 40% are the parties at the Dollhouse and Casa Roustan?
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+LOL
+awedjob — 05/28/2022
+$1Mil CK
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+It is true though, you can just look at the numbers in Places
+But many of them are delegates that just play poker and never leave
+heading to the beach, be back later <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128578;"
+    title="slight_smile"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f642.svg">
+awedjob — 05/28/2022
+Compared to LAND and NAME sales, wearable sales each month equal total value of about 5 parcels of land sold. Lately 5 parcels are sold in a day, no problem.
+awedjob — 05/28/2022
+Enjoy!
+ALPHAANGELS — 05/28/2022
+FORREAAL HAHAHAAH Yesterday I swear 77% of DCL was at Roustans <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128514;"
+    title="joy"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f602.svg">
+&#120189;&#120212;&#120218;&#120216;&#120217;&#120198;&#120211; — 05/28/2022
+Please vote yes for my proposal for 1 million mana <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128578;"
+    title="slight_smile"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f642.svg">
+ALPHAANGELS — 05/28/2022
+For youuuu <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="❤️‍&#128293;"
+    title="heart_on_fire"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/2764-fe0f-200d-1f525.svg"> ILL GET TO WORK <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#129346;"
+    title="champagne_glass"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f942.svg">
+<img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="&#128372;&#127995;"
+    title="levitate_tone1"
+    src="https://cdn.jsdelivr.net/gh/twitter/twemoji@latest/assets/svg/1f574-1f3fb.svg">
+Where Sinful at? That’s 10% <img
+    loading="lazy"
+    class="chatlog__emoji "
+    alt="check"
+    title="check"
+    src="https://cdn.discordapp.com/emojis/996492883488165968.gif">
+srJH — 05/28/2022
+So down for a flash mob. Roustan body paint wearable activate!</span></div></div></div></div><div id=chatlog__message-container-998979041149337621 class=chatlog__message-container data-message-id=998979041149337621><div class=chatlog__message><div class=chatlog__message-aside><div class=chatlog__short-timestamp title="Tuesday, July 19, 2022 8:46 AM">8:46 AM</div></div><div class=chatlog__message-primary><div class="chatlog__content chatlog__markdown"><span class=chatlog__markdown-preserve>Atrovenado — 06/11/2022
+Since yesterday it keeps crashing near my land! Does anyone knows whats happening ?
+awedjob — 06/11/2022
+What keeps crashing? Is there a build near your land that causes your browser to crash?
+Atrovenado — 06/11/2022
+No, I can even get close to the land that crashs...please try to go now to  -107,-94 
+ckbubbles — 06/11/2022
+omg @Atrovenado you&#39;re on babydoll row lol
+i just went to the coords and it works fine for me
+Atrovenado — 06/11/2022
+we fixed
+ckbubbles — 06/11/2022
+oh good!!
+Atrovenado — 06/11/2022
+Thks</span></div></div></div></div></div>
+
+</div>
+<div class=postamble><div class=postamble__entry>Exported 13 message(s)</div><div class=postamble__entry>Timezone: UTC-7</div></div>
